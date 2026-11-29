@@ -21,7 +21,11 @@ jobs:
           git reset --hard ${{ github.sha }}
 
       - name: Build and (re)start container
-        run: docker compose up -d --build app
+        # One image build at a time on sfo3-02. Every app that builds there takes
+        # this same host-wide lock (csalinas-dev/sfo3-02 README 4.2): two Next.js
+        # builds at once do not fit in the droplet's memory. Waits up to 40 min
+        # for another app's build, then fails the deploy rather than queue forever.
+        run: flock --timeout 2400 /run/lock/sfo3-02-build.lock docker compose up -d --build app
 
       - name: Prune dangling images
         run: docker image prune -f

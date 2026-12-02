@@ -61,6 +61,15 @@ const PlanYourVisit = () => {
         </Typography>
         <Typography variant="body1">Please tag us on social media @bugglights</Typography>
       </Glass>
+      <Box sx={{ width: '100%', maxWidth: '600px' }}>
+        <Image
+          src="/posts/santa-visits.jpg"
+          alt="Santa is coming to The Bugg Lights on Saturday, December 12, Saturday, December 19, and Thursday, December 24 (Christmas Eve). Bring the kids by to visit with him!"
+          width={1080}
+          height={1350}
+          style={{ width: '100%', height: 'auto' }}
+        />
+      </Box>
       <Grid container spacing={2}>
         {guidelines.map((item, index) => (
           <Grid item size={{ xs: 12, md: 4 }} key={index}>

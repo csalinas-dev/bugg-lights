@@ -70,6 +70,15 @@ const PlanYourVisit = () => {
           style={{ width: '100%', height: 'auto' }}
         />
       </Box>
+      <Box sx={{ width: '100%', maxWidth: '600px' }}>
+        <Image
+          src="/posts/aces-fry-guy.jpg"
+          alt="Food Truck Nights with Aces Fry Guy on the north side of The Bugg Lights: Friday, December 11 from 5:30 to 10pm, Saturday, December 12 from 7 to 10pm, Sunday, December 13 from 6 to 9pm, and December 18 through 24 from open to close. Serving fries, chicken, and tamales."
+          width={1080}
+          height={1350}
+          style={{ width: '100%', height: 'auto' }}
+        />
+      </Box>
       <Grid container spacing={2}>
         {guidelines.map((item, index) => (
           <Grid item size={{ xs: 12, md: 4 }} key={index}>

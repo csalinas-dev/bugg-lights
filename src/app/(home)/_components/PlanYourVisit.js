@@ -57,7 +57,7 @@ const PlanYourVisit = () => {
           Plan Your Visit
         </Typography>
         <Typography variant="body1" gutterBottom>
-          The Bugg Lights shine every night from Thanksgiving to New Year&apos;s. Hours are 6pm to 9pm Sunday through Thursday, and 6pm to 10pm on Fridays and Saturdays. Take your time as you walk through, enjoy the lights, snap photos, and soak in the holiday atmosphere while being mindful of the neighborhood.
+          The Bugg Lights shine every night from Thanksgiving to New Year&apos;s. Hours are 5:30pm to 9pm Sunday through Thursday, 5:30pm to 10pm on Fridays and Saturdays, and 5pm to 11pm on Christmas Eve. Take your time as you walk through, enjoy the lights, snap photos, and soak in the holiday atmosphere while being mindful of the neighborhood.
         </Typography>
         <Typography variant="body1">Please tag us on social media @bugglights</Typography>
       </Glass>
